@@ -1,0 +1,12 @@
+name,seed,episodes,initial,final,solved,normalized,bc_normalized,verdict,basis,wall_sec
+Independent_Q_Learning_SimpleSpread,1,2000,-75.795,-59.997,False,,,learns,gain +15.80,306.1
+MA_A2C_SimpleSpread,1,4000,-81.6,-66.866,False,,,learns,gain +14.73,170.3
+MA_DQN_SimpleSpread,1,2000,-75.125,-56.571,False,,,learns,gain +18.55,201.7
+MA_TRPO_SimpleSpread,1,4000,-75.941,-59.737,False,,,learns,gain +16.20,182.4
+MAACKTR_SimpleSpread,1,4000,-76.321,-57.639,False,,,learns,gain +18.68,185.3
+MADDPG_SimpleSpread,1,2000,-83.944,-58.065,False,,,learns,gain +25.88,473.7
+MAPPO_SimpleSpread,1,4000,-75.339,-58.383,False,,,learns,gain +16.96,200.8
+MASAC_SimpleSpread,1,2000,-79.904,-47.668,False,,,learns,gain +32.24,1124.8
+MATD3_SimpleSpread,1,2000,-90.234,-52.832,False,,,learns,gain +37.40,474.2
+QMIX_SimpleSpread,1,2000,-82.952,-167.026,False,,,needs tuning (2027),gain -84.07,275.0
+VDN_SimpleSpread,1,2000,-75.304,-52.24,False,,,learns,gain +23.06,212.8
