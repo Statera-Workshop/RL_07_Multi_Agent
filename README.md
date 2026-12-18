@@ -26,7 +26,21 @@ Model information in this README is generated from the working-group model list 
 
 ## Results (report seeds 10-14)
 
-No report-seed (10-14) results yet. The test procedure is in WG-RL-13 docs/PROCESS.md.
+| Run | Seeds | Solved | Mean solved episode | Final 100-episode mean | Other metrics (mean) |
+|---|---|---|---|---|---|
+| Independent_Q_Learning_SimpleSpread | 5 | 0/5 | - | -55.822 | - |
+| MAACKTR_SimpleSpread | 5 | 0/5 | - | -49.598 | - |
+| MADDPG_SimpleSpread | 5 | 0/5 | - | -54.070 | - |
+| MAPPO_SimpleSpread | 5 | 0/5 | - | -54.311 | - |
+| MASAC_SimpleSpread | 5 | 0/5 | - | -36.995 | - |
+| MATD3_SimpleSpread | 5 | 0/5 | - | -37.534 | - |
+| MA_A2C_SimpleSpread | 5 | 0/5 | - | -56.341 | - |
+| MA_DQN_SimpleSpread | 5 | 0/5 | - | -52.709 | - |
+| MA_TRPO_SimpleSpread | 5 | 0/5 | - | -53.378 | - |
+| QMIX_SimpleSpread | 5 | 0/5 | - | -178.737 | - |
+| VDN_SimpleSpread | 5 | 0/5 | - | -45.790 | - |
+
+Source: results/summary.csv; curves: results/curves/
 
 ## Learning check (1 seed, about 25% of the full budget)
 
